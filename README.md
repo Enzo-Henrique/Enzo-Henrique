@@ -31,6 +31,8 @@
 
 <div align="center">
 
+<img src="logo-miraculous.png" alt="Miraculous Strong Fighter Logo" width="600" />
+
 ### **[Miraculous Strong Fighter](https://github.com/Enzo-Henrique/Jogo-MSF-Miraculous-Strong-Fighter)**
 
 **Jogo de luta inspirado no universo Miraculous**  

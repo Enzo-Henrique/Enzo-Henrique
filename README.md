@@ -1,43 +1,79 @@
-# Olá, eu sou o Enzo Henrique Pêgo Flores! 👋
+<div align="center">
 
-Estou iniciando neste vasto e lindo mundo do desenvolvimento com o meu **Curso Técnico em Informática para Internet** no **SENAI de Florianópolis**.
+# <span style="color: #8B0000;">ENZO HENRIQUE PÊGO FLORES</span>
 
-Apaixonado por criar coisas na web e sempre buscando aprender mais a cada dia.
+### ⚡ Desenvolvedor Web em formação • SENAI Florianópolis
 
----
-
-## 🎓 Sobre mim
-
-- 📚 Estudante do Curso Técnico em Informática para Internet no SENAI Florianópolis
-- 🌱 Começando minha jornada no desenvolvimento web
-- 💡 Curioso e sempre aberto a aprender novas tecnologias
-- 🚀 Em busca de evoluir e construir projetos cada vez melhores
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 
 ---
 
-## 🛠️ Tecnologias que estou aprendendo
+### 🔥 "Estou iniciando neste vasto e lindo mundo do desenvolvimento"
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+</div>
 
----
+<br>
 
-## 🎮 Projeto em destaque
+<div align="center">
 
-### [Jogo MSF - Miraculous Strong Fighter](https://github.com/Enzo-Henrique/Jogo-MSF-Miraculous-Strong-Fighter)
+| 🎯 Foco Atual | 📚 Formação | 🚀 Status |
+|:-------------:|:-----------:|:---------:|
+| Front-End | Técnico em Informática para Internet | Em evolução constante |
+| JavaScript • HTML • CSS | SENAI Florianópolis | Construindo projetos reais |
 
-Meu primeiro grande projeto! Um jogo de luta inspirado no universo de Miraculous, desenvolvido com HTML, CSS e JavaScript.
-
-👉 [Ver repositório](https://github.com/Enzo-Henrique/Jogo-MSF-Miraculous-Strong-Fighter)
-
----
-
-## 📫 Contato
-
-- **LinkedIn**: [Enzo Henrique Pêgo Flores](https://www.linkedin.com/in/enzo-henrique-pêgo-flores)  
-  *(ajuste o link se necessário)*
+</div>
 
 ---
 
-⭐ Sempre em evolução — obrigado por visitar meu perfil!
+## <span style="color: #8B0000;">🎮 Projeto em Destaque</span>
+
+<div align="center">
+
+### **[Miraculous Strong Fighter](https://github.com/Enzo-Henrique/Jogo-MSF-Miraculous-Strong-Fighter)**
+
+**Jogo de luta inspirado no universo Miraculous**  
+Desenvolvido com HTML, CSS e JavaScript
+
+<a href="https://github.com/Enzo-Henrique/Jogo-MSF-Miraculous-Strong-Fighter">
+  <img src="https://img.shields.io/badge/Ver_Repositório-8B0000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## <span style="color: #8B0000;">💡 Sobre Mim</span>
+
+```txt
+┌─────────────────────────────────────────────────────────┐
+│  👨‍💻 Estudante de Técnico em Informática para Internet  │
+│  🏫 SENAI de Florianópolis                              │
+│  🌱 Começando minha jornada no desenvolvimento web      │
+│  ❤️  Apaixonado por criar interfaces e experiências     │
+│  🎯 Foco atual: HTML, CSS e JavaScript                  │
+└─────────────────────────────────────────────────────────┘
+```
+
+---
+
+## <span style="color: #8B0000;">📫 Contato</span>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/enzo-henrique-pêgo-flores">
+  <img src="https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚡ Sempre em evolução. Sempre construindo.
+
+<img src="https://komarev.com/ghpvc/?username=Enzo-Henrique&style=for-the-badge&color=8B0000" alt="Profile views" />
+
+</div>
